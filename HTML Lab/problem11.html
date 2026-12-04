@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html> <head> <title>Side Navigation Bar</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Side Navigation Bar */
+    .side-nav {
+        height: 100%;
+        width: 180px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: black;
+        padding-top: 20px;
+    }
+
+    /* Navigation Links */
+    .side-nav a {
+        display: block;
+        text-decoration: none;
+        padding: 12px 15px;
+        color: white;
+        cursor: pointer;
+    }
+
+    /* Hover Effect */
+    .side-nav a:hover {
+        color: red;
+        background-color: #333;
+    }
+
+    /* Right Side Main Content */
+    .main {
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    /* Content Sections */
+    .content {
+        display: none;
+    }
+
+    .content h1 {
+        color: blue;
+    }
+
+    .content p {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    #home {
+        display: block;
+    }
+</style>
+
+</head>
+
+<body>
+
+<!-- Side Navigation Bar -->
+<div class="side-nav">
+    <a onclick="showContent('about')">About Us</a>
+    <a onclick="showContent('department')">Department</a>
+    <a onclick="showContent('vision')">Vision</a>
+    <a onclick="showContent('mission')">Mission</a>
+    <a onclick="showContent('contact')">Contact Us</a>
+</div>
+
+<!-- Right Side Content -->
+<div class="main">
+
+    <div id="home" class="content">
+        <h1>Welcome to Our Website</h1>
+        <p>Click any option in the left navigation bar to view details here.</p>
+    </div>
+
+    <div id="about" class="content">
+        <h1>About Us</h1>
+        <p>Welcome to our website. We are committed to providing quality education and developing students' skills.</p>
+        <p>Our institution focuses on knowledge, creativity, innovation and student development.</p>
+    </div>
+
+    <div id="department" class="content">
+        <h1>Department</h1>
+        <p>Our institution has different departments to provide quality education.</p>
+        <ul>
+            <li>Computer Science</li>
+            <li>Information Technology</li>
+            <li>Electronics and Communication</li>
+            <li>Mechanical Engineering</li>
+        </ul>
+    </div>
+
+    <div id="vision" class="content">
+        <h1>Our Vision</h1>
+        <p>Our vision is to become a leading institution by providing quality education and creating responsible professionals.</p>
+    </div>
+
+    <div id="mission" class="content">
+        <h1>Our Mission</h1>
+        <p>Our mission is to provide excellent education, encourage innovation and develop technical and professional skills among students.</p>
+    </div>
+
+    <div id="contact" class="content">
+        <h1>Contact Us</h1>
+        <p>Email: info@example.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Address: Chennai, Tamil Nadu, India</p>
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+<script>
+    function showContent(id) {
+
+        // Hide all content sections
+        var sections = document.getElementsByClassName("content");
+
+        for (var i = 0; i < sections.length; i++) {
+            sections[i].style.display = "none";
+        }
+
+        // Display selected content
+        document.getElementById(id).style.display = "block";
+    }
+</script>
+
+</body> </html>

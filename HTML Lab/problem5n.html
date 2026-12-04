@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Information Website</title>
+
+<style>
+body {
+    font-family: Arial;
+}
+
+.container {
+    display: flex;
+    height: 500px;
+}
+
+.left {
+    width: 25%;
+    background-color: lightyellow;
+    padding: 20px;
+}
+
+.right {
+    width: 75%;
+    background-color: lightblue;
+    padding: 20px;
+}
+
+a {
+    display: block;
+    margin: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+</style>
+
+<script>
+function show(type)
+{
+    var data = {
+
+    fruit: "<h1>FRUITS</h1><img src='https://www.shutterstock.com/image-photo/various-kinds-fresh-colorful-fruits-260nw-2698161807.jpg' width='400'><p>fruits are a healthy fruit. It contains vitamins and fibre.Fruits are sweet or tangy foods grown on plants. Packed with vitamins, fiber, and water, they boost immunity, aid digestion, and give natural energy. Eating fresh fruits daily keeps bodies strong and healthy. Mangoes, bananas, apples, and oranges are popular favorites worldwide</p>",
+
+    vegetable: "<h1>VEGETABLES</h1><img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmNdRl4vDC-0wCrauzr5TLpjPveaIBcb7lcdflKOe4Aa4olVvXjV6mVC28&s=10' width='420'><p>vegitable are rich in Vitamin A.Vegetables are healthy plant parts full of vitamins, minerals, and fiber. Foods like carrots, spinach, tomatoes, and potatoes boost immunity and aid digestion. Eating many colorful vegetables every day keeps us strong, active, and protected from illness.</p>",
+
+    trees: "<h1>TREES</h1><img src='https://media.istockphoto.com/id/930082108/photo/solitary-lime-tree-in-fields-of-rapeseed-and-wheat-under-blue-sky.jpg?s=612x612&w=0&k=20&c=ALuNL8rkWjxYu8aCytJAoW13AdYC2Hc2DIgFbNQ6KcU=' width='420'><p>trees are a medicinal tree.rees are vital for life on Earth. They give us oxygen, cool shade, sweet fruits, and wood. Trees shelter birds and animals, prevent soil erosion, and clean the air. Planting and protecting trees helps create a healthy future for all.</p>",
+
+    flower: "<h1>FLOWERS</h1><img src='https://images.contentstack.io/v3/assets/bltcedd8dbd5891265b/blt134818d279038650/6668df6434f6fb5cd48aac34/beautiful-flowers-rose.jpeg?q=70&width=3840&auto=webp' width='320'><p> flowers are beautiful flower.Flowers, also known as blossoms and blooms, are the reproductive structures of flowering plants. Typically, they are structured in four circular levels .</p>"
+
+    };
+
+    document.getElementById("right").innerHTML = data[type];
+}
+</script>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="left">
+
+<h2>MENU</h2>
+
+<a onclick="show('fruit')">Fruits</a>
+
+<a onclick="show('vegetable')">Vegetables</a>
+
+<a onclick="show('trees')">Trees</a>
+
+<a onclick="show('flower')">Flowers</a>
+
+</div>
+
+<div class="right" id="right">
+
+<h1 align="center">WELCOME</h1>
+
+<p align="center">
+Click any item from the left side.
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

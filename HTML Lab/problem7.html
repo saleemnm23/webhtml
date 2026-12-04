@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+
+    <form>
+        <table border="1" cellpadding="3" cellspacing="0"
+               width="800">
+
+            <!-- First Name -->
+            <tr>
+                <td>FIRST NAME:</td>
+                <td>
+                    <input type="text" name="firstname"
+                           maxlength="30" size="20">
+                </td>
+            </tr>
+
+            <!-- Last Name -->
+            <tr>
+                <td>LAST NAME:</td>
+                <td>
+                    <input type="text" name="lastname"
+                           maxlength="30" size="20">
+                </td>
+            </tr>
+
+            <!-- Email -->
+            <tr>
+                <td>EMAIL ID:</td>
+                <td>
+                    <input type="email" name="email" size="20">
+                </td>
+            </tr>
+
+            <!-- Date of Birth -->
+            <tr>
+                <td>DOB</td>
+                <td>
+                    <input type="date" name="dob">
+                </td>
+            </tr>
+
+            <!-- Mobile Number -->
+            <tr>
+                <td>MOBILE NUMBER</td>
+                <td>
+                    <input type="tel" name="mobile"
+                           maxlength="10" pattern="[0-9]{10}">
+                </td>
+            </tr>
+
+            <!-- Gender -->
+            <tr>
+                <td>GENDER</td>
+                <td>
+                    <input type="radio" name="gender" value="male">
+                    male
+
+                    <input type="radio" name="gender" value="female">
+                    female
+                </td>
+            </tr>
+
+            <!-- Address -->
+            <tr>
+                <td>ADDRESS</td>
+                <td>
+                    <textarea name="address" rows="2" cols="16"></textarea>
+                </td>
+            </tr>
+
+            <!-- City -->
+            <tr>
+                <td>CITY</td>
+                <td>
+                    <input type="text" name="city" maxlength="30">
+                    (max 30 characters)
+                </td>
+            </tr>
+
+            <!-- Pin Code -->
+            <tr>
+                <td>PIN CODE</td>
+                <td>
+                    <input type="number" name="pincode"
+                           min="100000" max="999999">
+                    (6 digit number)
+                </td>
+            </tr>
+
+            <!-- State -->
+            <tr>
+                <td>STATE</td>
+                <td>
+                    <input type="text" name="state"
+                           maxlength="30" size="20">
+                </td>
+            </tr>
+
+            <!-- Country -->
+            <tr>
+                <td>COUNTRY</td>
+                <td>
+                    <input type="text" name="country" value="India">
+                </td>
+            </tr>
+
+            <!-- Hobbies -->
+            <tr>
+                <td>HOBBIES</td>
+                <td>
+                    <input type="checkbox" name="hobbies"
+                           value="Dancing">Dancing
+
+                    <input type="checkbox" name="hobbies"
+                           value="Singing">Singing
+
+                    <input type="checkbox" name="hobbies"
+                           value="Painting">painting
+
+                    <input type="checkbox" name="hobbies"
+                           value="Other">other
+
+                    <input type="text" name="other_hobby"
+                           placeholder="Specify">
+                </td>
+            </tr>
+
+            <!-- Qualification -->
+            <tr>
+                <td>Qualification</td>
+                <td>
+                    <table border="0" cellpadding="3" cellspacing="0"
+                           width="100%">
+
+                        <tr>
+                            <th>SL NO</th>
+                            <th>Examination</th>
+                            <th>BOARD</th>
+                            <th>PERCENTAGE</th>
+                            <th>YEAR OF PASSING</th>
+                        </tr>
+
+                        <tr>
+                            <td>1</td>
+                            <td>class x</td>
+                            <td>
+                                <input type="text" name="board10"
+                                       size="15">
+                            </td>
+                            <td>
+                                <input type="number" name="percentage10"
+                                       min="0" max="100" step="0.01">
+                            </td>
+                            <td>
+                                <input type="number" name="year10"
+                                       min="1900" max="2100">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>class xii</td>
+                            <td>
+                                <input type="text" name="board12"
+                                       size="15">
+                            </td>
+                            <td>
+                                <input type="number" name="percentage12"
+                                       min="0" max="100" step="0.01">
+                            </td>
+                            <td>
+                                <input type="number" name="year12"
+                                       min="1900" max="2100">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>DEGREE</td>
+                            <td>
+                                <input type="text" name="degree_board"
+                                       size="15">
+                            </td>
+                            <td>
+                                <input type="number" name="degree_percentage"
+                                       min="0" max="100" step="0.01">
+                            </td>
+                            <td>
+                                <input type="number" name="degree_year"
+                                       min="1900" max="2100">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>MASTERS</td>
+                            <td>
+                                <input type="text" name="masters_board"
+                                       size="15">
+                            </td>
+                            <td>
+                                <input type="number" name="masters_percentage"
+                                       min="0" max="100" step="0.01">
+                            </td>
+                            <td>
+                                <input type="number" name="masters_year"
+                                       min="1900" max="2100">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="2"></td>
+                            <td>(10 characters)</td>
+                            <td>(upto 2 decimals)</td>
+                            <td></td>
+                        </tr>
+
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Course Applied For -->
+            <tr>
+                <td>COURSE APPLIED FOR</td>
+                <td>
+                    <input type="radio" name="course" value="MCA"> MCA
+
+                    <input type="radio" name="course" value="M.Tech"> M.Tech
+
+                    <input type="radio" name="course" value="M.Sc"> M.Sc
+
+                    <input type="radio" name="course" value="Ph.D"> Ph.D
+                </td>
+            </tr>
+
+            <!-- Password -->
+            <tr>
+                <td>PASSWORD</td>
+                <td>
+                    <input type="password" name="password"
+                           maxlength="30">
+                    (max 30 characters)
+                </td>
+            </tr>
+
+            <!-- Date of TC -->
+            <tr>
+                <td>Date of TC:</td>
+                <td>
+                    <input type="date" name="tc_date">
+                </td>
+            </tr>
+
+            <!-- Submit and Reset -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="SUBMIT">
+                    <input type="reset" value="RESET">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
+
